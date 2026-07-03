@@ -90,13 +90,13 @@ A machine learning model for detecting fraudulent credit card transactions using
 
 **Tech Used:** Python • Scikit-Learn • Pandas • NumPy
 
-### 📈 Stock Market Trend Prediction
+📈 Stock Market Trend Prediction
 
 A deep learning project that predicts stock price movements using historical financial data.
 
 **Tech Used:** Python • TensorFlow • LSTM • Pandas
 
-### 🤖 AI Chat Applications
+🤖 AI Chat Applications
 
 Exploring conversational AI, prompt engineering, and intelligent assistants using modern AI technologies.
 
