@@ -29,3 +29,10 @@ Always open to collaborations, innovative ideas and exciting opportunities.
 ---
 
 **「 Stay Curious. Keep Building. Never Stop Learning. 」**
+## 🐍 My Contribution Journey
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/koushik2024-code/koushik2024-code/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/koushik2024-code/koushik2024-code/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/koushik2024-code/koushik2024-code/output/github-snake.svg" />
+</picture>
